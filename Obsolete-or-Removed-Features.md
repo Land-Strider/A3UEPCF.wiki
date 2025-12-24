@@ -13,4 +13,4 @@
 
 **Factory/Resource Rebuilding:** 
 -   Reconstruct destroyed rebel factories and resources for a flat cost of 5,000 money units using the "Rebuild Assets" button in the Commander Menu (`Y` > Commander > HQ Tab). You no longer have to wait for the enemy to retake the location before you can rebuild.
-    - Merged into AU on version 11.8.5 and now maintained by the AU developers.
+    - [Merged into AU on version 11.8.5](https://github.com/Antistasi-Ultimate-Community/A3-Antistasi-Ultimate/pull/654) and now maintained by the AU developers.
