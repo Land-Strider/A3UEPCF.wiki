@@ -15,4 +15,8 @@ Here we'll try to keep a list of features this extender no longer needs to have 
 
 **Factory/Resource Rebuilding:** 
 -   Reconstruct destroyed rebel factories and resources for a flat cost of 5,000 money units using the "Rebuild Assets" button in the Commander Menu (`Y` > Commander > HQ Tab). You no longer have to wait for the enemy to retake the location before you can rebuild.
-    - [Merged into AU on version 11.8.5](https://github.com/Antistasi-Ultimate-Community/A3-Antistasi-Ultimate/pull/654) and now maintained by the AU developers.
+    - [Merged into AU on version 11.8.5](https://github.com/Antistasi-Ultimate-Community/A3-Antistasi-Ultimate/pull/654) and now maintained by the AU developers.<
+
+### Map Enhancements
+-   **Town Names on Markers:** A parameter option to append the nearest town's name to map markers (e.g., "AAF Outpost" becomes "AAF Neochori Outpost"). This also updates related text, like convoy descriptions, for better clarity.
+-   **Shorter Emplacement Names:** An optional feature to shorten emplacement map markers to a simple icon and text (e.g., "Roadblock", "OP", "AA"). This helps reduce map clutter, especially when combined with the town names feature.
